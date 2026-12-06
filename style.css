@@ -690,7 +690,7 @@ footer p {
     .hero {
         min-height: 760px;
         grid-template-columns: 1fr;
-        grid-template-rows: 430px 330px;
+        grid-template-rows: minmax(430px, auto) 330px;
     }
 
     .hero-content {
